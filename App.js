@@ -1,43 +1,17 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
 
-/**
- * <div id=parent>
- *      <div id=child>
- *          <h1>I am h1 tag</h1>
- *          <h2>I am h2 tag</h2>
- *      </div>
- *      <div id=child2>
- *           <h1>I am h1 tag</h1>
- *           <h2>I am h2 tag</h2>
- *       </div>
- * </div>
- *
- *
- *
- *
- *
- */
+const elem = <span>React Element</span>;
 
-const parent = React.createElement("div", { id: "parent" }, [
-  React.createElement("div", { id: "child" }, [
-    React.createElement("h1", {}, "I am h1 tag"),
-    React.createElement("h2", {}, "I am h2 tag"),
-  ]),
+const jsxheading = <h1 id="heading">{elem} Namaste React From JSX</h1>;
 
-  React.createElement("div", { id: "child2" }, [
-    React.createElement("h1", {}, "I am h1 tags"),
-    React.createElement("h2", {}, "I am h2 tag"),
-  ]),
-]);
+const Title = () => <h1 id="heading">Namste React using JSX</h1>;
 
-const heading = React.createElement(
-  "h1",
-  { id: "heading", key: "ding3" },
-  "Hello World from React!",
+const HeadingComponent = () => (
+  <div id="container">
+    {jsxheading}
+    <h1 className="heading">Namaste React Functional Component</h1>
+  </div>
 );
-console.log(parent);
-
-const jsxheading = <h1 id="heading">Namaste React From JSX</h1>;
 const root = ReactDOM.createRoot(document.getElementById("root"));
-root.render(jsxheading);
+root.render(<HeadingComponent />);
