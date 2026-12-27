@@ -1,0 +1,30 @@
+{
+  "name": "namaste-react",
+  "version": "1.0.0",
+  "description": "This is a Namaste React by Vijay Mane",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html",
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vijaymane4104/Namaste-React.git"
+  },
+  "author": "Vijay Mane",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/vijaymane4104/Namaste-React/issues"
+  },
+  "homepage": "https://github.com/vijaymane4104/Namaste-React#readme",
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "overrides": {
+    "@lezer/lr": "1.4.13"
+  }
+}
