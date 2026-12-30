@@ -19,3 +19,40 @@
 - HTTP's
 - Tree Shacking - Remove unused code
 - Different Dev and Prod bundles
+
+/\*\*
+
+- Header
+- -Logo
+- -NavItems
+- Body
+- -Search
+- -Resraurent Container
+- -Resturent Card
+- -Dish name
+- -Image
+- -Restaurent Name
+- -Cuisines
+- -Time too Deliver
+- Footer
+- -Copyrights
+- -Links
+- -Address
+- -Contacts
+  \*/
+
+Two types of Export/Import
+
+-Default Export/Import
+export default Components;
+import Component from "path"
+
+- Named Export/Import
+  export const Components;
+  import {Components} from "path"
+
+# React Hooks
+
+- Normal javascript function written by facebook developer comes with specical power
+- useState() - superpowerful state variable in react
+- useEffect() -
