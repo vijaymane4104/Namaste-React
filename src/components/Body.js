@@ -2,12 +2,14 @@ import RestaurantCard from "../components/RestaurantCard";
 import resList from "../utilis/mockData";
 import { useState, useEffect } from "react";
 import Shimmer from "./Shimmer";
+import { Link } from "react-router";
 
 const Body = () => {
   const [listRes, setlistRes] = useState([]);
   const [filterdelistRes, setfilterdelistRes] = useState([]);
   const [searchText, setsearchText] = useState("");
   useEffect(() => {
+    console.log("call 1");
     fetchData();
   }, []);
 
@@ -16,7 +18,7 @@ const Body = () => {
       "https://www.swiggy.com/dapi/restaurants/list/v5?lat=19.1630&lng=72.8393&collection=83633&tags=layout_CCS_NorthIndian&sortBy=&filters=&type=rcv2&offset=0&page_type=null",
     );
     const json = await data.json();
-    console.log(json.data.cards[3]);
+    console.log(json.data);
     setlistRes(json.data.cards.slice(3));
     setfilterdelistRes(json.data.cards.slice(3));
   };
@@ -66,10 +68,12 @@ const Body = () => {
       </div>
       <div className="res-container">
         {filterdelistRes.map((restaurant) => (
-          <RestaurantCard
+          <Link
+            to={"/restaurant/" + restaurant.card.card.info.id}
             key={restaurant.card.card.info.id}
-            resData={restaurant}
-          />
+          >
+            <RestaurantCard resData={restaurant} />
+          </Link>
         ))}
       </div>
     </div>

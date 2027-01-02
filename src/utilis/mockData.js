@@ -1,4 +1,4 @@
-const resList = [
+export const resList = [
   {
     card: {
       card: {
@@ -690,4 +690,182 @@ const resList = [
   },
 ];
 
-export default resList;
+export const restaurantMenu = {
+  restaurant: {
+    id: "740264",
+    name: "Greens Restaurant",
+    city: "Mumbai",
+    area: "Goregaon West",
+    address:
+      "Kakaji Nagar, Jawahar Nagar, Goregaon West, Mumbai, Maharashtra 400064",
+    cuisines: ["North Indian", "South Indian"],
+    rating: 4.4,
+    totalRatings: "8.1K+",
+    costForTwo: 500,
+    deliveryTime: "30-35 mins",
+    isPureVeg: true,
+  },
+
+  menuCategories: [
+    {
+      id: "76347279",
+      name: "Meal for One",
+      subCategories: [
+        {
+          id: "76347321",
+          name: "Thali with Meals and Combos",
+          items: [
+            {
+              id: "203002947",
+              name: "Paneer Butter Masala Thali",
+              description:
+                "[Serves 1] [Mild] Soft paneer in a rich buttery gravy and steamed rice.",
+              price: 545,
+              isVeg: true,
+              inStock: true,
+              addons: [
+                {
+                  name: "Accompaniments",
+                  choices: [
+                    { name: "Boondi Raita", price: 132 },
+                    { name: "Veg Raita", price: 132 },
+                    { name: "Fried Papad", price: 65 },
+                    { name: "Roasted Papad", price: 65 },
+                    { name: "Plain Curd", price: 138 },
+                  ],
+                },
+                {
+                  name: "Choice Of Tandoori Starters",
+                  choices: [
+                    { name: "Corn Paneer Seekh Kebab", price: 363 },
+                    { name: "Tandoori Soya Chaap", price: 362 },
+                    { name: "Tandoori Aloo", price: 329 },
+                    { name: "Paneer Tikka Dry", price: 407 },
+                    { name: "Peri Peri Paneer Tikka", price: 418 },
+                  ],
+                },
+                {
+                  name: "Chaas/Lassi",
+                  choices: [
+                    { name: "Greens Special Lassi", price: 248 },
+                    { name: "Salted Lassi", price: 175 },
+                    { name: "Sweet Lassi", price: 197 },
+                    { name: "Buttermilk", price: 109 },
+                  ],
+                },
+              ],
+            },
+            {
+              id: "203002945",
+              name: "Veg Deluxe Thali Meal",
+              description:
+                "Serves 1 | Mild | Chana masala, mixed vegetables, dal fry, steamed rice and 2 whole wheat chapatis, with a dessert, raita and a crisp papad.",
+              price: 439,
+              isVeg: true,
+              inStock: true,
+            },
+            {
+              id: "203002950",
+              name: "Chole Thali",
+              description:
+                "[Serves 1] Spiced Punjabi chole served with choice of rice or bread making it a perfect lunch.",
+              price: 329,
+              isVeg: true,
+              inStock: true,
+            },
+          ],
+        },
+      ],
+    },
+
+    {
+      id: "pav-bhaji",
+      name: "Pav Bhaji",
+      subCategories: [
+        {
+          id: "pav-bhaji-items",
+          name: "Pav Bhaji",
+          items: [
+            {
+              id: "203003074",
+              name: "Pav Bhaji [2 Pav]",
+              description:
+                "[Serves 1] [Mild] The iconic Mumbai street favorite rich buttery mashed veggie gravy served with two soft pavs.",
+              price: 242,
+              isVeg: true,
+              inStock: true,
+              isBestseller: true,
+              rating: 4.3,
+            },
+            {
+              id: "120765605",
+              name: "Cheese Pav Bhaji",
+              description:
+                "Our classic buttery Mumbai pav bhaji topped with grated cheese.",
+              price: 303,
+              isVeg: true,
+              inStock: true,
+              rating: 3.8,
+            },
+            {
+              id: "120765601",
+              name: "Jain Pav Bhaji",
+              description:
+                "Rich buttery mashed vegetable gravy made without onion or garlic.",
+              price: 260,
+              isVeg: true,
+              inStock: true,
+              rating: 4.1,
+            },
+            {
+              id: "120765628",
+              name: "Paneer Pav Bhaji",
+              description:
+                "Rich premium vegetable bhaji with soft crumbled paneer cubes.",
+              price: 314,
+              isVeg: true,
+              inStock: true,
+            },
+            {
+              id: "120765609",
+              name: "Cheese Khada Pav Bhaji",
+              description:
+                "Chunky vegetable street-style bhaji topped with melted cheese.",
+              price: 314,
+              isVeg: true,
+              inStock: true,
+              rating: 4.6,
+            },
+            {
+              id: "203003071",
+              name: "Cheesy Masala Pav",
+              description:
+                "Masala-coated soft street pavs loaded with melted cheese.",
+              price: 314,
+              isVeg: true,
+              inStock: true,
+            },
+            {
+              id: "120765638",
+              name: "Paneer Masala Pav",
+              description:
+                "Soft pavs stuffed with spicy paneer bhurji and street masalas.",
+              price: 285,
+              isVeg: true,
+              inStock: true,
+            },
+            {
+              id: "150446247",
+              name: "Jain Cheese Pav Bhaji",
+              description:
+                "Jain-compliant no-onion, no-garlic bhaji topped with cheese.",
+              price: 314,
+              isVeg: true,
+              inStock: true,
+            },
+          ],
+        },
+      ],
+    },
+  ],
+};

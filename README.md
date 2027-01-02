@@ -56,3 +56,12 @@ import Component from "path"
 - Normal javascript function written by facebook developer comes with specical power
 - useState() - superpowerful state variable in react
 - useEffect() -
+
+# Types of Routing
+
+- Client side Routing
+- Server side Routing
+
+# Component Life cycle
+
+- https://projects.wojtekmaj.pl/react-lifecycle-methods-diagram/
