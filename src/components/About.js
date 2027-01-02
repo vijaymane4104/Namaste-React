@@ -17,7 +17,6 @@ class About extends Component {
         About
         <h1>Namaste react About Us</h1>
         <UserClass name={"first"} location={"Mumbai"} />
-        <UserClass name={"second"} location={"US"} />
       </div>
     );
   }

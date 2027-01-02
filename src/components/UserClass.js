@@ -3,31 +3,36 @@ class UserClass extends React.Component {
   constructor(props) {
     super(props);
     this.state = {
-      count: 0,
-      count2: 2,
+      userInfo: {
+        login: "Dummyname",
+        location: "dummy location",
+      },
     };
     console.log(this.props.name + "Child class constructor");
   }
   async componentDidMount() {
     const data = await fetch("https://api.github.com/users/vijaymane4104");
+    const json = await data.json();
+    console.log(json);
+    this.setState({
+      userInfo: json,
+    });
     console.log(this.props.name + "Child Did Mount");
+  }
+
+  componentDidUpdate() {
+    console.log("Component did update ");
+  }
+  componentWillUnmount() {
+    console.log("Component will unmount");
   }
   render() {
     console.log(this.props.name + "Child class Render");
-    const { name, location } = this.props;
+    const { login, location, avatar_url } = this.state.userInfo;
     return (
       <div className="user-card">
-        <h1>Count:{this.state.count}</h1>
-        <button
-          onClick={() => {
-            this.setState({
-              count: this.state.count + 1,
-            });
-          }}
-        >
-          Count Increase
-        </button>
-        <h2>Name:{name}</h2>
+        <img src={avatar_url} />
+        <h2>Name:{login}</h2>
         <h3>Location:{location}</h3>
         <h4>Contact:@vijaymane856</h4>
       </div>
